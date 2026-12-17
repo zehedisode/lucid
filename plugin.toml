@@ -1,0 +1,8 @@
+#:schema https://raw.githubusercontent.com/anomalyco/opencode-rune/dev/crates/opencode-plugin-spec/plugin.schema.json
+id = "lucid"
+name = "Lucid"
+version = "1.3.0"
+contract = "1.19"
+description = "Prompt kutusundaki mesaji daha net hale getirir ve Shift+Space ile onaylatir"
+entry = "init.js"
+capabilities = ["server-write"]
